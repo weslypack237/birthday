@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday, My Love 🎂</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Dancing+Script:wght@700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor" id="cursor"></div>
+
+<!-- Floating Petals -->
+<div class="petal-field" id="petalField"></div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lbClose">✕</button>
+  <img id="lbImg" src="" alt=""/>
+  <video id="lbVideo" controls></video>
+</div>
+
+<!-- ══════════ HERO ══════════ -->
+<section id="hero">
+  <div class="hero-glow"></div>
+  <p class="hero-tag" style="margin-bottom:1rem;">✦ A celebration for someone extraordinary ✦</p>
+  <h1 class="hero-title">
+    Happy<br>Birthday<br><em>My Love</em>
+  </h1>
+  <p class="hero-sub" style="margin-top:1.5rem;">Today the world is more beautiful because you're in it</p>
+  <div class="hero-arrow"></div>
+</section>
+
+<!-- ══════════ LOVE LETTER ══════════ -->
+<section id="letter">
+  <div class="letter-inner">
+    <div style="text-align:center">
+      <span class="section-label">From the depths of my heart</span>
+      <h2 class="section-heading">A Letter Just for You</h2>
+    </div>
+    <div class="letter-card">
+      <p class="letter-text">
+        My darling,<br><br>
+        On this magical day, I want you to know that every morning I wake up grateful — 
+        grateful that life was kind enough to place you in my world. You are not just 
+        a part of my story; you <em>are</em> the best chapter.<br><br>
+        Your laugh is the sound that makes every room feel like home. Your eyes carry 
+        warmth that no winter can ever touch. And your heart — your extraordinary heart — 
+        is the most beautiful thing I have ever had the privilege of knowing.<br><br>
+        Today belongs entirely to you. May every wish you whisper come true, 
+        may every dream you carry find its wings, and may you feel — even for just 
+        this one day — how endlessly, completely, and forever you are loved.<br><br>
+        Happy Birthday, my beautiful girl. 🌹
+      </p>
+      <p class="letter-signature">Forever yours ♥</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PHOTO GALLERY ══════════ -->
+<section id="gallery">
+  <div class="gallery-header">
+    <span class="section-label">Your moments</span>
+    <h2 class="section-heading">A Gallery of You</h2>
+    <p style="color:rgba(255,245,247,.5);margin-top:.8rem;font-size:1rem;">
+      Click any photo to enlarge it ✦
+    </p>
+  </div>
+
+  <div class="gallery-grid" id="galleryGrid">
+    <div class="photo-card" data-type="image" data-caption="My sunshine 🌸">
+      <img src="../photos/photo1.jpeg" alt="Her photo 1" onerror="this.src='https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&q=80'"/>
+      <div class="photo-overlay"><span class="photo-caption">My sunshine 🌸</span></div>
+    </div>
+
+    <div class="photo-card" data-type="image" data-caption="So beautiful ✨">
+      <img src="../photos/photo2.jpeg" alt="Her photo 2" onerror="this.src='https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80'"/>
+      <div class="photo-overlay"><span class="photo-caption">So beautiful ✨</span></div>
+    </div>
+
+    <div class="photo-card" data-type="image" data-caption="My world 🌍">
+      <img src="../photos/photo3.jpeg" alt="Her photo 3" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80'"/>
+      <div class="photo-overlay"><span class="photo-caption">My world 🌍</span></div>
+    </div>
+
+    <div class="photo-card" data-type="image" data-caption="Unforgettable 💫">
+      <img src="../photos/photo4.jpeg" alt="Her photo 4" onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80'"/>
+      <div class="photo-overlay"><span class="photo-caption">Unforgettable 💫</span></div>
+    </div>
+
+    <div class="photo-card" data-type="image" data-caption="Pure joy 🥰">
+      <img src="../photos/photo5.jpeg" alt="Her photo 5" onerror="this.src='https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=600&q=80'"/>
+      <div class="photo-overlay"><span class="photo-caption">Pure joy 🥰</span></div>
+    </div>
+
+    <div class="photo-card" data-type="image" data-caption="Every moment 🌹">
+      <img src="../photos/photo6.jpeg" alt="Her photo 6" onerror="this.src='https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=600&q=80'"/>
+      <div class="photo-overlay"><span class="photo-caption">Every moment 🌹</span></div>
+    </div>
+
+    <div class="photo-card" data-type="video" data-src="../photos/video1.mp4" data-caption="Laughing together 🎥">
+      <video muted preload="metadata" playsinline>
+        <source src="../photos/video1.mp4" type="video/mp4">
+      </video>
+      <div class="photo-overlay"><span class="photo-caption">Video: Beautiful Damsel</span></div>
+    </div>
+
+    <div class="photo-card" data-type="video" data-src="../photos/video2.mp4" data-caption="A gentle moment 🎥">
+      <video muted preload="metadata" playsinline>
+        <source src="../photos/video2.mp4" type="video/mp4">
+      </video>
+      <div class="photo-overlay"><span class="photo-caption">Video: A gentle moment</span></div>
+    </div>
+
+    <div class="photo-card" data-type="video" data-src="../photos/video3.mp4" data-caption="A special memory 🎥">
+      <video muted preload="metadata" playsinline>
+        <source src="../photos/video3.mp4" type="video/mp4">
+      </video>
+      <div class="photo-overlay"><span class="photo-caption">Video: My Expression</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ COUNTDOWN ══════════ -->
+<section id="countdown">
+  <span class="section-label">She's been lighting up the world for</span>
+  <h2 class="section-heading">Time Since Your First Breath</h2>
+  <p style="color:rgba(255,245,247,.45);margin-top:.5rem;font-size:.95rem;">
+    Born on <strong>2006-05-05</strong> — the countdown uses that exact date.
+  </p>
+  <div class="countdown-grid">
+    <div class="count-box"><div class="count-number" id="cdYears">--</div><div class="count-label">Years</div></div>
+    <div class="count-box"><div class="count-number" id="cdMonths">--</div><div class="count-label">Months</div></div>
+    <div class="count-box"><div class="count-number" id="cdDays">--</div><div class="count-label">Days</div></div>
+    <div class="count-box"><div class="count-number" id="cdHours">--</div><div class="count-label">Hours</div></div>
+    <div class="count-box"><div class="count-number" id="cdMins">--</div><div class="count-label">Minutes</div></div>
+    <div class="count-box"><div class="count-number" id="cdSecs">--</div><div class="count-label">Seconds</div></div>
+  </div>
+</section>
+
+<!-- ══════════ WISH MESSAGE ══════════ -->
+<section id="wish">
+  <div class="wish-inner">
+    <span class="section-label">Leave him a message</span>
+    <h2 class="section-heading">Send Your Wishes 💌</h2>
+    <p>Write something beautiful — his reply will come straight to your heart (and your WhatsApp).</p>
+
+    <div class="wish-form">
+      <input type="text" id="senderName" placeholder="Your name (e.g. Her Boyfriend 😍)" />
+      <textarea id="wishMsg" placeholder="Write me a message… ✍️"></textarea>
+      <button class="btn-send" id="sendBtn">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.557 4.121 1.529 5.849L.057 23.428a.75.75 0 0 0 .921.916l5.684-1.49A11.942 11.942 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.731 9.731 0 0 1-4.95-1.351l-.355-.213-3.676.964.982-3.587-.233-.368A9.707 9.707 0 0 1 2.25 12c0-5.376 4.374-9.75 9.75-9.75S21.75 6.624 21.75 12 17.376 21.75 12 21.75z"/></svg>
+        Send via WhatsApp
+      </button>
+      <div class="success-msg" id="successMsg">
+        ✓ Opening WhatsApp to send the message… 🎉
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <p>Made with every heartbeat, just for you 🌹</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
